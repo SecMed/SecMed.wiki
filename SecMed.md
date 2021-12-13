@@ -4,4 +4,4 @@ The platform will be developed and maintained separately from medical device app
 
 Will be IEEE-11073 compliant medical devices. Will use state-of-the-art security at hardware, operating systems layers to provide a secure platform without sacrificing performance, usability, maintainability, availability. 
 
-![](https://viewer.diagrams.net/?tags={}&highlight=0000ff&edit=_blank&layers=1&nav=1&title=diagram#RzZddb5swFIZ%2FDZeTsElIuOzSr6nqIhVNk3rnwglYA9syh5D0188EA0GkVXexwBX2e%2Bxj%2B%2FGLMY63yQ8Pmqn0WcaQOdSND45361BKVy41j1o5NkrgB42QaB43EumFkL%2BDFV2rljyGYtAQpcyQq6EYSSEgwoHGtJbVsNlOZsNRFUtgJIQRy8bqbx5jalXiun3gEXiS2qHXSxt4Y9GfRMtS2PGEFNBEctamsU2LlMWyOpO8O8fbaCmxKeWHDWQ11pZY0%2B%2F%2Bg2g3ZQ0Cv9LhVfv7n7eMVmpBty%2Fvr1yyp29ek2XPstKieGQ6rkxSO2k8toxOq4Q6met436uUI4SKRXW0Mq4wWop5ZmrEFG1a0AiHD%2BdLOgrGWCBzQH00TdoOLXzrqUVg61W%2FQ%2BuV1dKzzfGtxqwpki51T8cULKB%2FgLUYwdoq0Ay5SIwcHguE3BSeQAuWzY8fmZrfcsTvRqmMR4agFLPj1b24k%2FHyR7xeYAdmPQYCdZ%2Bl4Cj17Lh5F3wWXMC2%2Fl%2FY1mOblZia1czFaZ2zPiFGyDWRBReQxbw52CaG5flfgEWvCaudwDktRChwHu5akrm5i5ARsF8qZjj9HcNfzo4VHbEKQe%2F56cjfam4WZvhQ90ZHNZ0Iy%2Fqq5v4wst7VpKjP8hqUeCtUB2lCxKvgap8HU%2B2v06fY2e%2BKd%2FcX)
+
